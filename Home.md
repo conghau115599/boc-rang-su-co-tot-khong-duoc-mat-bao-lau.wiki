@@ -6,7 +6,7 @@ Tuy nhiên dù là lý do nào đi nữa thì theo các bác sĩ răng hàm mặ
 
 Hãy cùng tham khảo bài viết dưới đây để trả lời tất cả các câu hỏi ở trên nhé.
 
-***Lưu ý**, bài viết hơn 4000 chữ, bạn có thể <a href="https://nhakhoahollywood.vn/boc-rang-su-co-tot-khong-duoc-mat-bao-lau/" target="_blank" rel="noopener"><span style="color: #ff0000;">click VÀO ĐÂY</span></a>
+***Lưu ý**, bài viết hơn 4000 chữ, bạn có thể <a href="https://nhakhoahollywood.vn/boc-rang-su-co-tot-khong-duoc-mat-bao-lau/" target="_blank" rel="noopener"><span style="color: #ff0000;">**click VÀO ĐÂY**</span></a>
  để đọc ý chính 
 
 ## <a href="https://github.com/conghau115599/boc-rang-su-co-tot-khong-duoc-mat-bao-lau/wiki" target="_blank" rel="noopener"><span style="color: #ff0000;">Bọc răng sứ để làm gì? Có tốt không?</span></a>
@@ -43,7 +43,7 @@ Các chuyên gia hàng đầu về răng miệng cho biết, độ bền của r
 
 Khi được sử dụng để bọc và bao chụp lên những chiếc răng thật, mão răng sứ không chỉ đóng vai trò phục hình lại những răng cũng như tạo tính thẩm mỹ hơn cho nụ cười, mà nó còn có vai trò bảo tồn răng thật và tránh xảy ra tình trạng tiêu xương hàm hiệu quả. Bởi răng sứ giống như một thanh nẹp, ràng buộc những phần còn lại của răng gãy, sứt, vỡ, là một chiếc lá chắn để vi khuẩn cũng như các mảng bám thức ăn không thể bám tụ và xâm nhập vào cùi răng được.
 
->>> XEM THÊM: Mất Oan 40 Triệu Chỉ Vì Không Biết Khi Nào Nên Bọc Răng Sứ Và Những Tác Hại Mà Bọc Răng Sứ Gây Ra
+> ## XEM THÊM: <a href="http://bit.ly/boc-rang-su-la-gi-co-gay-tac-hai-khong" target="_blank" rel="noopener"><span style="color: #ff0000;">Tác Hại Kinh Hoàng Của Việc Bọc Răng Sứ Không Đúng Thời Điểm</span></a>
 
 ## Bọc răng sứ thẩm mỹ có đau không?
 
@@ -105,11 +105,11 @@ Công nghệ càng hiện đại thì việc chế tạo răng sứ càng chính
 
 Trước khi bọc răng toàn sứ thẩm mỹ, bạn cần lưu ý những điều sau:
 
-1/ Thăm khám tổng quát răng miệng và lắng nghe chẩn đoán từ bác sĩ
+**1/ Thăm khám tổng quát răng miệng và lắng nghe chẩn đoán từ bác sĩ**
 
 Đây là thủ tục bắt buộc nếu bạn muốn bọc răng toàn sứ thẩm mỹ hay muốn thực hiện một phương pháp phục hình răng bất kì nào đó. Thể trạng và tình trạng răng miệng của mỗi người mỗi khác, không thể sử dụng chung một quy trình hay phương pháp phục hình giống nhau được. Tùy từng trường hợp mà bác sĩ sẽ chẩn đoán và quyết định phương pháp bọc răng toàn sứ cho bạn là gì, thời gian và quy trình ra sao…
 
-2/ Điều trị dứt điểm bệnh lí răng miệng trước khi bọc răng toàn sứ
+**2/ Điều trị dứt điểm bệnh lí răng miệng trước khi bọc răng toàn sứ**
 
 Việc kiểm tra và thăm khám tại nha khoa nhằm mục đích xác định những bệnh lí răng miệng nhằm đưa ra phương pháp điều trị dứt điểm trước khi bọc răng toàn sứ. Một số bệnh lí về răng miệng có thể gặp như sâu răng, viêm nha chu, viêm nướu, viêm tủy răng… nếu không kịp thời phát hiện và điều trị sẽ làm ảnh hưởng đến chất lượng bọc răng toàn sứ, gây ra những biến chứng như đau nhức, cộm, ê buốt… sau khi bọc răng sứ, khiến bạn khó chịu khi ăn nhai.
 
@@ -117,16 +117,16 @@ Một số bệnh lí như viêm tủy, sâu răng mức độ nặng…, nếu 
 
 Đối với viêm nha chu, nếu không điều trị mà vẫn bọc răng toàn sứ thì bệnh sẽ ngày càng nặng hơn và có thể làm cho trụ răng bị lung lay. Một thời gian sau bạn có thể sẽ bị mất đi chiếc răng sứ đó.
 
-3/ Đảm bảo có mão sứ phù hợp trước khi bọc răng toàn sứ
+**3/ Đảm bảo có mão sứ phù hợp trước khi bọc răng toàn sứ**
 <img class="aligncenter wp-image-7495" src="https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-tot-khong-duoc-mat-bao-lau-7.jpg" alt="" width="597" height="392" srcset="https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-tot-khong-duoc-mat-bao-lau-7.jpg 830w, https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-tot-khong-duoc-mat-bao-lau-7-300x197.jpg 300w, https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-tot-khong-duoc-mat-bao-lau-7-768x504.jpg 768w" sizes="(max-width: 597px) 100vw, 597px">
 
 Kích thước, màu sắc của mão răng sứ phải phù hợp với cùi răng thật để khi lắp răng toàn sứ đảm bảo mão sứ sát khít với viền nướu và cùi răng được mài, răng đạt độ thẩm mỹ tối ưu, chức năng ăn nhai cũng như độ chịu lực của răng cao nhất. Nếu mão răng sứ không phù hợp sẽ dễ làm sâu răng tái phát, thức ăn thừa bám vào khe nướu, viền chân răng gây hôi miệng… Vậy nên, trước khi bọc răng toàn sứ, bác sĩ cần đảm bảo tỉ lệ phù hợp của mão răng sứ với cùi răng thật. Muốn có được độ chính xác tuyệt đối đòi hỏi tay nghề của bác sĩ phải cao cũng như thiết bị y tế tại cơ sở nha khoa phải hiện đại.
 
-4/ Điều trị cả các bệnh lí toàn thân
+**4/ Điều trị cả các bệnh lí toàn thân**
 
 Ngoài bệnh lí về răng miệng thì những người mắc các bệnh lí toàn thân có thể bọc răng toàn sứ được không là điều mà rất nhiều người thắc mắc hiện nay. Đối với những người bị bệnh tim mạch, bác sĩ cần thận trọng khi dùng thuốc giảm đau, thuốc tê bởi trong quy trình bọc sứ cần phải mài răng, thao tác này cũng ít nhiều tác động tới tâm lý của bệnh nhân. Còn đối với những trường hợp bị tăng huyết áp, tiểu đường và một số bệnh lí khác thì bọc răng toàn sứ không gây tổn hại đến sức khỏe của bệnh nhân.
 
-5/ Lựa chọn địa chỉ nha khoa uy tín và chất lượng
+**5/ Lựa chọn địa chỉ nha khoa uy tín và chất lượng**
 
 Một địa chỉ nha khoa uy tín và chất lượng đòi hỏi phải luôn đặt yêu cầu về chất lượng và độ an toàn lên hàng đầu. Ớ đó cần có đội ngũ bác sĩ tận tâm, giàu kinh nghiệm với những thao tác thật sự chính xác, cùng với hệ thống trang thiết bị đồng bộ, hiện đại. Những điều kiện này sẽ quyết định sự thành công của ca phục hình bọc răng sứ trong thời gian ngắn nhất và đảm bảo không có bất kỳ biến chứng nào xảy ra. Vì vậy, trước khi quyết định bọc răng toàn sứ thẩm mỹ, bạn nên tìm hiểu và lựa chọn cho mình một địa chỉ nha khoa tốt nhất.
 
