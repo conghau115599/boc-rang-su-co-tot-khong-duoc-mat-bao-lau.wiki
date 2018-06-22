@@ -4,6 +4,9 @@ Thời gian gần đây rộ lên trào lưu bọc răng sứ. Có thể nói đ
 
 Tuy nhiên dù là lý do nào đi nữa thì theo các bác sĩ răng hàm mặt, cần đảm bảo an toàn cho người bọc răng sứ. Trên thực tế đã có những trường hợp gặp biến chứng sau bọc răng sứ hoặc vỡ răng sứ, ảnh hưởng không nhỏ đến sức khỏe. Vậy thì bọc răng sứ thẩm mỹ có tốt không? Mất thời gian bao lâu? Và những lưu ý trước và sau khi bọc răng sứ là gì?
 
+> ## XEM THÊM: <a href="http://bit.ly/boc-rang-su-la-gi-co-gay-tac-hai-khong" target="_blank" rel="noopener"><span style="color: #ff0000;">Tác Hại Kinh Hoàng Của Việc Bọc Răng Sứ Không Đúng Thời Điểm</span></a>
+
+
 Hãy cùng tham khảo bài viết dưới đây để trả lời tất cả các câu hỏi ở trên nhé.
 
 ***Lưu ý**, bài viết hơn 4000 chữ, bạn có thể <a href="https://nhakhoahollywood.vn/boc-rang-su-co-tot-khong-duoc-mat-bao-lau/" target="_blank" rel="noopener"><span style="color: #ff0000;">**click VÀO ĐÂY**</span></a>
@@ -42,8 +45,6 @@ Các chuyên gia hàng đầu về răng miệng cho biết, độ bền của r
 <img class="aligncenter wp-image-7490 size-full" src="https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-tot-khong-duoc-mat-bao-lau-2.jpg" alt="" width="565" height="359" srcset="https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-tot-khong-duoc-mat-bao-lau-2.jpg 565w, https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-tot-khong-duoc-mat-bao-lau-2-300x191.jpg 300w" sizes="(max-width: 565px) 100vw, 565px">
 
 Khi được sử dụng để bọc và bao chụp lên những chiếc răng thật, mão răng sứ không chỉ đóng vai trò phục hình lại những răng cũng như tạo tính thẩm mỹ hơn cho nụ cười, mà nó còn có vai trò bảo tồn răng thật và tránh xảy ra tình trạng tiêu xương hàm hiệu quả. Bởi răng sứ giống như một thanh nẹp, ràng buộc những phần còn lại của răng gãy, sứt, vỡ, là một chiếc lá chắn để vi khuẩn cũng như các mảng bám thức ăn không thể bám tụ và xâm nhập vào cùi răng được.
-
-> ## XEM THÊM: <a href="http://bit.ly/boc-rang-su-la-gi-co-gay-tac-hai-khong" target="_blank" rel="noopener"><span style="color: #ff0000;">Tác Hại Kinh Hoàng Của Việc Bọc Răng Sứ Không Đúng Thời Điểm</span></a>
 
 ## Bọc răng sứ thẩm mỹ có đau không?
 
