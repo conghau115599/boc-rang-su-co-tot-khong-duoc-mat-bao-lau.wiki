@@ -9,9 +9,6 @@ Tuy nhiên dù là lý do nào đi nữa thì theo các bác sĩ răng hàm mặ
 
 Hãy cùng tham khảo bài viết dưới đây để trả lời tất cả các câu hỏi ở trên nhé.
 
-***Lưu ý**, bài viết hơn 4000 chữ, bạn có thể <a href="https://nhakhoahollywood.vn/boc-rang-su-co-tot-khong-duoc-mat-bao-lau/" target="_blank" rel="noopener"><span style="color: #ff0000;">**click VÀO ĐÂY**</span></a>
- để đọc ý chính 
-
 ## <a href="https://github.com/conghau115599/boc-rang-su-co-tot-khong-duoc-mat-bao-lau/wiki" target="_blank" rel="noopener"><span style="color: #ff0000;">Bọc răng sứ để làm gì? Có tốt không?</span></a>
 
 <img class="aligncenter wp-image-7497" src="https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-tot-khong-duoc-mat-bao-lau.jpg" alt="" width="568" height="353" srcset="https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-tot-khong-duoc-mat-bao-lau.jpg 752w, https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-tot-khong-duoc-mat-bao-lau-300x186.jpg 300w" sizes="(max-width: 568px) 100vw, 568px">
